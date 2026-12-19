@@ -100,6 +100,10 @@
     "url": "https://www.hrzucchetti.it/infoupdate/HR1/HR1_26.03.00_001.pdf"
   },
   {
+    "versione": "26.03.00_001",
+    "url": "https://www.hrzucchetti.it/infoupdate/ERM/ERM_26.03.00_001.pdf"
+  },
+  {
     "versione": "26.03.00_000",
     "url": "https://www.hrzucchetti.it/infoupdate/HR1/HR1_26.03.00_000.pdf"
   },
@@ -170,6 +174,10 @@
   {
     "versione": "26.01.00_000",
     "url": "https://www.hrzucchetti.it/infoupdate/HRC/HRC_26.01.00_000.pdf"
+  },
+  {
+    "versione": "26.00.01_002",
+    "url": "https://www.hrzucchetti.it/infoupdate/DWH/DWH_26.00.01_002.pdf"
   },
   {
     "versione": "26.00.01_001",
